@@ -1,5 +1,7 @@
 
 import type { Metadata } from "next";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import Loader from "@/components/Loader";
 import "./globals.css";
 
@@ -17,7 +19,11 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <Loader />
+        <Navbar />
+
         {children}
+
+        <Footer />
       </body>
     </html>
   );

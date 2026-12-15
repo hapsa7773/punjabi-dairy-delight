@@ -51,7 +51,7 @@ export default function FeaturedProducts() {
                   Product Size
                 </p>
                 <p className="mt-1 text-xl font-bold text-[#07549A]">
-                  1 Litre
+                 500 Ml
                 </p>
               </div>
             </div>

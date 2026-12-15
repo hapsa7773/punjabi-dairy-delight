@@ -1,68 +1,42 @@
 
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function Loader() {
-  const [visible, setVisible] = useState(true);
-  const iframeRef = useRef<HTMLIFrameElement>(null);
+  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    document.body.style.overflow = "hidden";
+    const key = "punjabi-dairy-loader-shown";
 
-    let poll: ReturnType<typeof setInterval> | undefined;
+    const navigation = performance.getEntriesByType(
+      "navigation"
+    )[0] as PerformanceNavigationTiming;
 
-    const finishLoader = () => {
-      setVisible(false);
-    };
+    const isRefresh = navigation?.type === "reload";
+    const alreadyShown = sessionStorage.getItem(key);
 
-    const checkLoader = () => {
-      try {
-        const loader =
-          iframeRef.current?.contentDocument?.getElementById("loader");
+    if (!alreadyShown || isRefresh) {
+      setVisible(true);
+      sessionStorage.setItem(key, "true");
 
-        if (loader?.classList.contains("done")) {
-          if (poll) clearInterval(poll);
-          finishLoader();
-        }
-      } catch {
-        // Fallback handles loading errors.
-      }
-    };
+      const timer = window.setTimeout(() => {
+        setVisible(false);
+      }, 13000);
 
-    const startChecking = () => {
-      if (poll) clearInterval(poll);
-      checkLoader();
-      poll = setInterval(checkLoader, 150);
-    };
-
-    const fallback = setTimeout(finishLoader, 13000);
-
-    const iframe = iframeRef.current;
-    iframe?.addEventListener("load", startChecking);
-
-    return () => {
-      if (poll) clearInterval(poll);
-      clearTimeout(fallback);
-      iframe?.removeEventListener("load", startChecking);
-      document.body.style.overflow = "";
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!visible) {
-      document.body.style.overflow = "";
+      return () => window.clearTimeout(timer);
     }
-  }, [visible]);
+
+    setVisible(false);
+  }, []);
 
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-0 z-[99999] h-screen w-screen bg-[#EAF3FF]">
+    <div className="fixed inset-0 z-[9999] bg-white">
       <iframe
-        ref={iframeRef}
         src="/punjabi-loader.html"
-        title="Punjab Dairy Delight Loading Animation"
+        title="Punjab Dairy Delight Loader"
         className="h-full w-full border-0"
       />
     </div>
