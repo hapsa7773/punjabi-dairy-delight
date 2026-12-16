@@ -22,13 +22,13 @@ export default function Navbar() {
         {/* ORIGINAL 3D LOGO */}
         <Link
           href="/"
-          aria-label="Punjab Dairy Delight Home"
-          className="relative z-20 flex h-[110px] w-[150px] shrink-0 items-center justify-center"
+          aria-label="Punjabi Dairy Delight Home"
+          className="relative z-20 flex h-[74px] w-[100px] shrink-0 items-center justify-center"
         >
           <iframe
             src="/logo3d.html"
-            title="Punjab Dairy Delight 3D Logo"
-            className="h-[115px] w-[145px] shrink-0 border-0 bg-transparent"
+            title="Punjabi Dairy Delight 3D Logo"
+            className="h-[74px] w-[100px] shrink-0 border-0 bg-transparent"
             scrolling="no"
           />
         </Link>

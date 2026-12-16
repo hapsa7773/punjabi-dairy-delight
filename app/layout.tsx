@@ -7,8 +7,11 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Punjab Dairy Delight",
-  description: "Punjab Dairy Delight - Premium Dairy Products",
+  title: {
+    template: "%s | Punjabi Dairy Delight",
+    default: "Punjabi Dairy Delight",
+  },
+  description: "Punjabi Dairy Delight - Premium Dairy Products",
 };
 
 export default function RootLayout({
@@ -17,7 +20,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    // The Loader's inline script sets data-loader on <html> before React hydrates.
+    <html lang="en" suppressHydrationWarning>
       <body>
         <Loader />
         <Navbar />

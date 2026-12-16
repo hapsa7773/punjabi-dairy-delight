@@ -1,6 +1,13 @@
 
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Our Products - A2 Cow Ghee 500ml, 1 Litre & 5 Litre",
+  description:
+    "Explore Punjabi Dairy Delight Shudh A2 Cow Ghee in 500ml and 1 Litre jars and a 5 Litre tin. Enquire now for your pack.",
+};
 
 const products = [
   {
@@ -8,7 +15,7 @@ const products = [
     size: "500ml",
     image: "/images/ghee-jar-500ml.webp",
     description:
-      "Discover the richness of Punjab Dairy Delight Shudh A2 Cow Ghee.",
+      "Discover the richness of Punjabi Dairy Delight Shudh A2 Cow Ghee.",
     tag: "500ml Pack",
   },
   {
@@ -48,7 +55,7 @@ export default function ProductsPage() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:mt-6 sm:text-base sm:leading-8">
-          Explore the Punjab Dairy Delight collection,
+          Explore the Punjabi Dairy Delight collection,
           beginning with our Shudh A2 Cow Ghee.
         </p>
 
@@ -98,7 +105,7 @@ export default function ProductsPage() {
               <div className="p-6 sm:p-7">
 
                 <p className="text-xs font-bold uppercase tracking-wider text-[#0876C9]">
-                  Punjab Dairy Delight
+                  Punjabi Dairy Delight
                 </p>
 
                 <h3 className="mt-3 text-xl font-extrabold sm:text-2xl">
@@ -135,7 +142,7 @@ export default function ProductsPage() {
         </h2>
 
         <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
-          Connect with us to know more about Punjab Dairy Delight products.
+          Connect with us to know more about Punjabi Dairy Delight products.
         </p>
 
         <Link

@@ -3,7 +3,7 @@
 
 export default function WhatsAppButton() {
   const phoneNumber = "916283975797";
-  const message = "Hello, I want to know more about Punjab Dairy Delight products.";
+  const message = "Hello, I want to know more about Punjabi Dairy Delight products.";
 
   return (
     <a

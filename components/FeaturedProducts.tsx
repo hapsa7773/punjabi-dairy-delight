@@ -9,7 +9,7 @@ export default function FeaturedProducts() {
         {/* Heading */}
         <div className="mb-14">
           <p className="text-sm font-bold uppercase tracking-[4px] text-[#168BCB]">
-            Punjab Dairy Delight
+            Punjabi Dairy Delight
           </p>
 
           <h2 className="mt-4 text-4xl font-bold tracking-tight text-[#07549A] md:text-5xl">
@@ -70,7 +70,7 @@ export default function FeaturedProducts() {
 
             <Image
               src="/images/hero-dairy.png"
-              alt="Punjab Dairy Delight Shudh A2 Cow Ghee"
+              alt="Punjabi Dairy Delight Shudh A2 Cow Ghee"
               fill
               priority={false}
               sizes="(max-width: 1024px) 100vw, 50vw"

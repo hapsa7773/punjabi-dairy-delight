@@ -19,12 +19,12 @@ export default function Footer() {
         {/* BRAND */}
         <div>
           <Link href="/" className="inline-block">
-            <div className="relative h-20 w-52">
+            <div className="relative h-36 w-40">
               <Image
-                src="/images/logo.png"
-                alt="Punjab Dairy Delight Logo"
+                src="/images/logo-light.png"
+                alt="Punjabi Dairy Delight Logo"
                 fill
-                sizes="208px"
+                sizes="160px"
                 className="object-contain object-left"
               />
             </div>
@@ -41,7 +41,7 @@ export default function Footer() {
   href="https://www.instagram.com/punjabidairydelight/"
   target="_blank"
   rel="noopener noreferrer"
-  aria-label="Punjab Dairy Delight Instagram"
+  aria-label="Punjabi Dairy Delight Instagram"
   className="mt-6 inline-flex h-12 w-12 items-center justify-center rounded-full bg-white transition hover:scale-110"
 >
   <svg
@@ -183,8 +183,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center sm:flex-row sm:text-left">
 
           <p className="text-sm text-blue-100">
-           © 2026 Punjab Dairy Delight. All Rights Reserved.
-            All Rights Reserved.
+           © 2026 Punjabi Dairy Delight. All Rights Reserved.
           </p>
 
           <p className="text-sm text-blue-100">

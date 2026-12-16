@@ -2,6 +2,11 @@
 import Image from "next/image";
 import Link from "next/link";
 
+// With object-cover the image is drawn wider than the screen, so ask for more than
+// 100vw. Both heroes share this value so that only one file is preloaded.
+const heroSizes =
+  "(max-width: 639px) 228vw, (max-width: 767px) 171vw, (max-width: 1023px) 128vw, 100vw";
+
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#07549A]">
@@ -10,14 +15,14 @@ export default function Hero() {
       <div className="bg-[#07549A] pt-24 lg:hidden">
 
         {/* Product Image */}
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#0876C9]">
+        <div className="relative aspect-square w-full sm:aspect-[4/3] md:aspect-[16/9] overflow-hidden bg-[#0876C9]">
           <Image
             src="/images/hero-dairy.png"
             alt="Punjabi Dairy Delight A2 Cow Ghee"
             fill
             priority
-            sizes="100vw"
-            className="object-contain object-center"
+            sizes={heroSizes}
+            className="object-cover object-[84%_center]"
           />
         </div>
 
@@ -68,7 +73,7 @@ export default function Hero() {
           alt="Punjabi Dairy Delight Premium A2 Cow Ghee"
           fill
           priority
-          sizes="100vw"
+          sizes={heroSizes}
           className="scale-[0.88] object-cover object-center"
         />
 

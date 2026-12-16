@@ -1,6 +1,13 @@
 
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description:
+    "Read the story, mission and values behind Punjabi Dairy Delight and our premium A2 Cow Ghee.",
+};
 
 const values = [
   {
@@ -70,28 +77,38 @@ export default function AboutPage() {
       {/* OUR STORY */}
       <section className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 lg:grid-cols-2">
 
-        <div className="relative flex min-h-[420px] items-center justify-center overflow-hidden rounded-[28px] bg-[#F1F7FF] p-8 sm:min-h-[480px]">
+        <div className="relative flex min-h-[420px] items-center justify-center overflow-hidden rounded-[28px] bg-[#F1F7FF] p-3 sm:min-h-[480px] sm:p-8">
           <div className="absolute left-0 top-0 h-48 w-48 rounded-full bg-blue-100/60 blur-3xl" />
 
           <div className="relative grid w-full grid-cols-2 items-center gap-3">
 
-            <div className="relative h-[300px] sm:h-[360px]">
+            <div className="relative h-[240px] overflow-hidden rounded-2xl sm:h-[360px]">
               <Image
                 src="/images/ghee-jar-500ml.webp"
                 alt="Punjabi Dairy Delight 500ml A2 Cow Ghee"
                 fill
-                sizes="(max-width: 640px) 45vw, 250px"
-                className="object-contain drop-shadow-xl"
+                sizes="(max-width: 640px) 290px, 400px"
+                className="scale-[1.15] object-cover"
               />
             </div>
 
-            <div className="relative h-[340px] sm:h-[400px]">
+            <div className="relative h-[240px] overflow-hidden rounded-2xl sm:h-[360px]">
               <Image
                 src="/images/ghee-jar-1l.png"
-                alt="Punjab Dairy Delight 1 Litre A2 Cow Ghee"
+                alt="Punjabi Dairy Delight 1 Litre A2 Cow Ghee"
                 fill
-                sizes="(max-width: 640px) 45vw, 250px"
-                className="object-contain drop-shadow-xl"
+                sizes="(max-width: 640px) 240px, 360px"
+                className="object-cover"
+              />
+            </div>
+
+            <div className="relative col-span-2 aspect-[3/2] overflow-hidden rounded-2xl">
+              <Image
+                src="/images/ghee-jar-5l.png"
+                alt="Punjabi Dairy Delight 5 Litre A2 Cow Ghee tin"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
               />
             </div>
 
@@ -136,6 +153,15 @@ export default function AboutPage() {
               </p>
               <p className="mt-1 text-sm text-gray-600">
                 Ghee Jar
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-[#EAF3FF] px-6 py-4">
+              <p className="text-2xl font-extrabold text-[#07549A]">
+                5 Litre
+              </p>
+              <p className="mt-1 text-sm text-gray-600">
+                Ghee Tin
               </p>
             </div>
           </div>
@@ -232,7 +258,7 @@ export default function AboutPage() {
         </h2>
 
         <p className="mx-auto mt-5 max-w-xl leading-7 text-blue-100">
-          Explore our products and discover Punjab Dairy Delight.
+          Explore our products and discover Punjabi Dairy Delight.
         </p>
 
         <Link

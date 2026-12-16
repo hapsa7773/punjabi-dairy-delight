@@ -1,16 +1,14 @@
 
-"use client";
+import type { Metadata } from "next";
+import ContactForm from "@/components/ContactForm";
 
-import { useState } from "react";
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Contact Punjabi Dairy Delight in Pathankot, Punjab by phone, WhatsApp, email or Instagram to enquire about our Shudh A2 Cow Ghee.",
+};
 
 export default function ContactPage() {
-  const [submitted, setSubmitted] = useState(false);
-
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    setSubmitted(true);
-  }
-
   return (
     <main className="overflow-hidden bg-white text-[#183B60]">
 
@@ -32,7 +30,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-base leading-8 text-gray-600 sm:text-lg">
-            Have a question about Punjab Dairy Delight?
+            Have a question about Punjabi Dairy Delight?
             Connect with us. We would love to hear from you.
           </p>
         </div>
@@ -140,9 +138,6 @@ export default function ContactPage() {
                 <p className="mt-1 text-gray-600">
                   @punjabidairydelight
                 </p>
-                <p className="mt-1 text-sm text-gray-500">
-                  88 Followers
-                </p>
                 <p className="mt-2 text-sm font-semibold text-[#0876C9]">
                   Follow Us →
                 </p>
@@ -163,86 +158,7 @@ export default function ContactPage() {
             Fill in your details and share your enquiry with us.
           </p>
 
-          {submitted ? (
-            <div className="mt-8 rounded-2xl bg-[#EAF3FF] p-6 text-center">
-              <div className="text-4xl text-[#0876C9]">✓</div>
-
-              <h3 className="mt-3 text-xl font-bold">
-                Thank You!
-              </h3>
-
-              <p className="mt-2 text-gray-600">
-                Your form demo has been submitted.
-                Email delivery is not connected yet.
-              </p>
-
-              <button
-                onClick={() => setSubmitted(false)}
-                className="mt-5 font-bold text-[#0876C9]"
-              >
-                Send Another Message
-              </button>
-            </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="mt-8 space-y-5">
-
-              <div>
-                <label className="mb-2 block text-sm font-semibold">
-                  Full Name
-                </label>
-                <input
-                  type="text"
-                  placeholder="Enter your full name"
-                  required
-                  className="w-full rounded-xl border border-blue-100 bg-[#F8FBFF] px-5 py-4 outline-none transition focus:border-[#0876C9]"
-                />
-              </div>
-
-              <div>
-                <label className="mb-2 block text-sm font-semibold">
-                  Email Address
-                </label>
-                <input
-                  type="email"
-                  placeholder="Enter your email address"
-                  required
-                  className="w-full rounded-xl border border-blue-100 bg-[#F8FBFF] px-5 py-4 outline-none transition focus:border-[#0876C9]"
-                />
-              </div>
-
-              <div>
-                <label className="mb-2 block text-sm font-semibold">
-                  Phone Number
-                </label>
-                <input
-                  type="tel"
-                  placeholder="Enter your phone number"
-                  required
-                  className="w-full rounded-xl border border-blue-100 bg-[#F8FBFF] px-5 py-4 outline-none transition focus:border-[#0876C9]"
-                />
-              </div>
-
-              <div>
-                <label className="mb-2 block text-sm font-semibold">
-                  Your Message
-                </label>
-                <textarea
-                  rows={5}
-                  placeholder="Write your message here..."
-                  required
-                  className="w-full resize-none rounded-xl border border-blue-100 bg-[#F8FBFF] px-5 py-4 outline-none transition focus:border-[#0876C9]"
-                />
-              </div>
-
-              <button
-                type="submit"
-                className="w-full rounded-full bg-[#07549A] px-7 py-4 font-bold text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#0876C9]"
-              >
-                Submit Enquiry →
-              </button>
-
-            </form>
-          )}
+          <ContactForm />
         </div>
 
       </section>
