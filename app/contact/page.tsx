@@ -8,6 +8,9 @@ export const metadata: Metadata = {
     "Contact Punjabi Dairy Delight in Pathankot, Punjab by phone, WhatsApp, email or Instagram to enquire about our Shudh A2 Cow Ghee.",
 };
 
+const googleMapsLink =
+  "https://maps.app.goo.gl/xF46VXGcsYLLnX3s8?g_st=iw";
+
 export default function ContactPage() {
   return (
     <main className="overflow-hidden bg-white text-[#183B60]">
@@ -99,28 +102,31 @@ export default function ContactPage() {
               </div>
             </a>
 
-            {/* ADDRESS */}
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=-Parmanand+%2C+Pathankot%2C+Punjab+143534"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-start gap-5 rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg"
-            >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
-                📍
-              </div>
+            {/* ORIGINAL GOOGLE MAPS LOCATION */}
+            <div className="rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg">
+              <div className="flex items-start gap-5">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
+                  📍
+                </div>
 
-              <div>
-                <h3 className="font-bold">Our Location</h3>
-                <p className="mt-1 leading-7 text-gray-600">
-                  Parmanand ,
-                  Pathankot, Punjab – 143534
-                </p>
-                <p className="mt-2 text-sm font-semibold text-[#0876C9]">
-                  Get Directions →
-                </p>
+                <div>
+                  <h3 className="font-bold">Our Location</h3>
+                  <p className="mt-1 leading-7 text-gray-600">
+                    Parmanand,
+                    Pathankot, Punjab – 143534
+                  </p>
+
+                  <a
+                    href={googleMapsLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-flex items-center rounded-full bg-[#07549A] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#168BCB]"
+                  >
+                    Get Directions →
+                  </a>
+                </div>
               </div>
-            </a>
+            </div>
 
             {/* INSTAGRAM */}
             <a
@@ -175,7 +181,7 @@ export default function ContactPage() {
         </p>
 
         <a
-          href="https://wa.me/916283575797"
+          href="https://wa.me/916283975797"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 inline-block rounded-full bg-white px-9 py-4 font-bold text-[#07549A] transition hover:bg-blue-100"
