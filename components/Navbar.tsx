@@ -8,7 +8,6 @@ const links = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "Our Products", href: "/products" },
-  // { name: "Quality", href: "/quality" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -16,73 +15,89 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="absolute top-0 left-0 z-50 w-full bg-transparent">
-      <nav className="mx-auto mt-5 flex h-[76px] max-w-[1400px] items-center justify-between rounded-full border border-white/70 bg-white/85 px-8 shadow-[0_10px_35px_rgba(0,0,0,0.18)] backdrop-blur-xl">
+    <header className="absolute left-0 top-0 z-50 w-full px-3 pt-3 sm:px-5 sm:pt-5">
 
-       
-          {/* 3D Logo */}
-<div className="relative z-10 flex h-[110px] w-[150px] shrink-0 items-center justify-center">
-  <iframe
-    src="/logo3d.html"
-    title="Punjab Dairy Delight 3D Logo"
-    className="h-[115px] w-[145px] shrink-0 border-0 bg-transparent"
-    scrolling="no"
-  />
-</div>
+      <nav className="mx-auto flex h-[76px] max-w-[1400px] items-center justify-between rounded-full border border-white/70 bg-white/90 px-3 shadow-[0_10px_35px_rgba(0,0,0,0.15)] backdrop-blur-xl sm:px-6 lg:px-8">
 
-        {/* Desktop Navigation */}
-        <div className="hidden items-center gap-9 md:flex">
+        {/* ORIGINAL 3D LOGO */}
+        <Link
+          href="/"
+          aria-label="Punjab Dairy Delight Home"
+          className="relative z-20 flex h-[110px] w-[150px] shrink-0 items-center justify-center"
+        >
+          <iframe
+            src="/logo3d.html"
+            title="Punjab Dairy Delight 3D Logo"
+            className="h-[115px] w-[145px] shrink-0 border-0 bg-transparent"
+            scrolling="no"
+          />
+        </Link>
+
+        {/* DESKTOP NAVIGATION */}
+        <div className="hidden items-center gap-5 md:flex lg:gap-8">
           {links.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="text-[15px] font-semibold text-[#263B50] transition duration-300 hover:text-[#07549A]"
+              className="whitespace-nowrap text-sm font-semibold text-[#263B50] transition hover:text-[#07549A] lg:text-[15px]"
             >
               {link.name}
             </Link>
           ))}
         </div>
 
-        {/* Enquire Now */}
+        {/* ENQUIRE BUTTON */}
         <a
-          href="https://wa.me/"
-          className="hidden rounded-full border border-white/40 bg-gradient-to-r from-[#07549A] to-[#168BCB] px-8 py-3 text-sm font-bold text-white shadow-lg transition duration-300 hover:scale-105 md:block"
+          href="https://wa.me/916283975797"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden whitespace-nowrap rounded-full bg-gradient-to-r from-[#07549A] to-[#168BCB] px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:scale-105 md:block lg:px-7"
         >
-          Enquire Now <span className="ml-1 text-yellow-300">●</span>
+          Enquire Now →
         </a>
 
-        {/* Mobile Menu Button */}
+        {/* MOBILE MENU BUTTON */}
         <button
+          type="button"
           onClick={() => setMenuOpen(!menuOpen)}
-          className="text-2xl text-[#07549A] md:hidden"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-3xl text-[#07549A] md:hidden"
           aria-label="Toggle navigation"
           aria-expanded={menuOpen}
         >
-          ☰
+          {menuOpen ? "×" : "☰"}
         </button>
+
       </nav>
 
-      {/* Mobile Navigation */}
+      {/* MOBILE MENU */}
       {menuOpen && (
-        <div className="mx-5 mt-3 flex flex-col gap-4 rounded-2xl border border-white/70 bg-white/95 px-6 py-5 shadow-xl backdrop-blur-xl md:hidden">
-          {links.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-              className="font-semibold text-[#263B50] hover:text-[#07549A]"
-            >
-              {link.name}
-            </Link>
-          ))}
+        <div className="mx-2 mt-3 rounded-2xl border border-blue-100 bg-white/95 p-5 shadow-xl backdrop-blur-xl md:hidden">
+
+          <div className="flex flex-col gap-1">
+            {links.map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+                className="rounded-xl px-4 py-3 font-semibold text-[#263B50] hover:bg-[#EAF3FF]"
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+
           <a
-            href="https://wa.me/"
-            className="rounded-full bg-[#07549A] px-5 py-3 text-center font-semibold text-white"
+            href="https://wa.me/916283975797"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 block rounded-full bg-[#07549A] px-5 py-3 text-center font-bold text-white"
           >
-            Enquire Now
+            Enquire Now →
           </a>
+
         </div>
       )}
+
     </header>
   );
 }

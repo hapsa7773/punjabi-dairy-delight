@@ -15,7 +15,7 @@ export default function ContactPage() {
     <main className="overflow-hidden bg-white text-[#183B60]">
 
       {/* HERO */}
-      <section className="relative bg-[#EAF3FF] px-6 py-24 text-center sm:py-28">
+      <section className="relative bg-[#EAF3FF] px-6 pb-20 pt-40 text-center sm:pb-24 sm:pt-44 lg:pt-40">
         <div className="absolute -left-20 top-0 h-64 w-64 rounded-full bg-blue-200/40 blur-3xl" />
         <div className="absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-sky-200/40 blur-3xl" />
 
@@ -250,7 +250,7 @@ export default function ContactPage() {
       {/* BOTTOM CTA */}
       <section className="bg-[#07549A] px-6 py-20 text-center text-white">
         <h2 className="text-3xl font-extrabold sm:text-4xl">
-          Thank You for Choosing Punjab Dairy Delight
+          Thank You for Choosing Punjabi Dairy Delight
         </h2>
 
         <p className="mx-auto mt-5 max-w-xl leading-8 text-blue-100">

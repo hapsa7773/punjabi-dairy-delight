@@ -41,7 +41,7 @@ export default function FeaturedProducts() {
             <div className="mt-6 h-1 w-16 rounded-full bg-[#168BCB]" />
 
             <p className="mt-6 max-w-md text-base leading-8 text-gray-600">
-              Explore Punjab Dairy Delight's Shudh A2 Cow Ghee,
+              Explore Punjabi Dairy Delight's Shudh A2 Cow Ghee,
               presented in its distinctive packaging.
             </p>
 

@@ -6,72 +6,70 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#07549A]">
 
-     
-{/* MOBILE HERO */}
-<div className="lg:hidden bg-[#07549A] pt-24">
+      {/* MOBILE HERO */}
+      <div className="bg-[#07549A] pt-24 lg:hidden">
 
-  {/* Product Image */}
-  <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#0876C9]">
-    <Image
-      src="/images/hero-dairy.png"
-      alt="Punjab Dairy Delight A2 Cow Ghee"
-      fill
-      priority
-      sizes="100vw"
-      className="object-contain object-center"
-    />
-  </div>
+        {/* Product Image */}
+        <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#0876C9]">
+          <Image
+            src="/images/hero-dairy.png"
+            alt="Punjabi Dairy Delight A2 Cow Ghee"
+            fill
+            priority
+            sizes="100vw"
+            className="object-contain object-center"
+          />
+        </div>
 
-  {/* Text Content */}
-  <div className="px-6 pb-12 pt-8 text-center text-white">
+        {/* Text Content */}
+        <div className="px-6 pb-12 pt-8 text-center text-white">
 
-    <span className="inline-block rounded-full border border-white/40 bg-white/10 px-4 py-3 text-xs font-medium">
-      Welcome to Punjab Dairy Delight
-    </span>
+          <span className="inline-block rounded-full border border-white/40 bg-white/10 px-4 py-3 text-xs font-medium">
+            Welcome to Punjabi Dairy Delight
+          </span>
 
-    <h1 className="mt-7 text-3xl font-extrabold leading-tight sm:text-4xl">
-      Experience the
-      <span className="mt-2 block text-sky-200">
-        Goodness of Pure Ghee
-      </span>
-    </h1>
+          <h1 className="mt-7 text-3xl font-extrabold leading-tight sm:text-4xl">
+            Experience the
+            <span className="mt-2 block text-sky-200">
+              Goodness of Pure Ghee
+            </span>
+          </h1>
 
-    <p className="mx-auto mt-5 max-w-md text-base leading-7 text-white/90">
-      Discover the richness of our dairy range,
-      starting with our premium A2 Cow Ghee.
-    </p>
+          <p className="mx-auto mt-5 max-w-md text-base leading-7 text-white/90">
+            Discover the richness of our dairy range,
+            starting with our premium A2 Cow Ghee.
+          </p>
 
-    <div className="mt-8 flex flex-col items-center gap-4">
+          <div className="mt-8 flex flex-col items-center gap-4">
 
-      <Link
-        href="/products"
-        className="w-full max-w-sm rounded-full bg-white px-7 py-4 font-bold text-[#07549A]"
-      >
-        Explore Products →
-      </Link>
+            <Link
+              href="/products"
+              className="w-full max-w-sm rounded-full bg-white px-7 py-4 font-bold text-[#07549A]"
+            >
+              Explore Products →
+            </Link>
 
-      <Link
-        href="/contact"
-        className="w-full max-w-sm rounded-full border border-white/80 px-7 py-4 font-bold text-white"
-      >
-        Contact Us
-      </Link>
+            <Link
+              href="/contact"
+              className="w-full max-w-sm rounded-full border border-white/80 px-7 py-4 font-bold text-white"
+            >
+              Contact Us
+            </Link>
 
-    </div>
-  </div>
-</div>
-
+          </div>
+        </div>
+      </div>
 
       {/* DESKTOP HERO */}
-      <div className="relative hidden min-h-[650px] overflow-hidden lg:block">
+      <div className="relative hidden min-h-[650px] overflow-hidden bg-[#07549A] lg:block">
 
         <Image
           src="/images/hero-dairy.png"
-          alt="Punjab Dairy Delight Premium A2 Cow Ghee"
+          alt="Punjabi Dairy Delight Premium A2 Cow Ghee"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center"
+          className="scale-[0.88] object-cover object-center"
         />
 
         <div className="absolute inset-0 bg-gradient-to-r from-[#064B8C]/50 via-transparent to-transparent" />
@@ -81,7 +79,7 @@ export default function Hero() {
           <div className="w-full max-w-[570px] translate-y-10 text-white">
 
             <span className="inline-block rounded-full border border-white/50 bg-white/10 px-5 py-3 text-sm font-medium backdrop-blur-sm">
-              Welcome to Punjab Dairy Delight
+              Welcome to Punjabi Dairy Delight
             </span>
 
             <h1 className="mt-8 text-5xl font-extrabold leading-[1.15] tracking-tight xl:text-6xl">

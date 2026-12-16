@@ -26,11 +26,10 @@ export default function AboutPage() {
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-[#EAF3FF]">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:py-28">
-
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 pt-40 sm:pt-44 lg:grid-cols-2 lg:pb-28 lg:pt-44">
           <div>
             <span className="inline-block rounded-full bg-white px-5 py-2 text-sm font-semibold text-[#07549A] shadow-sm">
-              ABOUT PUNJAB DAIRY DELIGHT
+              ABOUT PUNJABI DAIRY DELIGHT
             </span>
 
             <h1 className="mt-7 text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
@@ -41,7 +40,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="mt-6 max-w-lg text-lg leading-8 text-gray-600">
-              Discover Punjab Dairy Delight, where dairy products
+              Discover Punjabi Dairy Delight, where dairy products
               meet everyday goodness. Our journey begins with
               premium A2 Cow Ghee.
             </p>
@@ -57,7 +56,7 @@ export default function AboutPage() {
           <div className="relative h-[380px] overflow-hidden rounded-[32px] shadow-xl sm:h-[480px]">
             <Image
               src="/images/about.png"
-              alt="Punjab Dairy Delight dairy products"
+              alt="Punjabi Dairy Delight dairy products"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -79,7 +78,7 @@ export default function AboutPage() {
             <div className="relative h-[300px] sm:h-[360px]">
               <Image
                 src="/images/ghee-jar-500ml.webp"
-                alt="Punjab Dairy Delight 500ml A2 Cow Ghee"
+                alt="Punjabi Dairy Delight 500ml A2 Cow Ghee"
                 fill
                 sizes="(max-width: 640px) 45vw, 250px"
                 className="object-contain drop-shadow-xl"
@@ -109,7 +108,7 @@ export default function AboutPage() {
           </h2>
 
           <p className="mt-6 leading-8 text-gray-600">
-            Punjab Dairy Delight brings together the goodness
+            Punjabi Dairy Delight brings together the goodness
             of dairy and a passion for quality. Starting with
             our premium A2 Cow Ghee, we aim to make dairy
             products a delightful part of everyday life.
