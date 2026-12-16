@@ -181,7 +181,7 @@ export default function ContactPage() {
         </p>
 
         <a
-          href="https://wa.me/916283975797"
+          href="https://wa.me/916283575797"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 inline-block rounded-full bg-white px-9 py-4 font-bold text-[#07549A] transition hover:bg-blue-100"
