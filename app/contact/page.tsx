@@ -61,7 +61,7 @@ export default function ContactPage() {
 
             {/* PHONE */}
             <a
-              href="tel:+916283975797"
+              href="tel:+916283575797"
               className="flex items-start gap-5 rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg"
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
@@ -71,7 +71,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="font-bold">Call Us</h3>
                 <p className="mt-1 text-gray-600">
-                  +91 6283975797
+                  +91 6283575797
                 </p>
                 <p className="mt-2 text-sm font-semibold text-[#0876C9]">
                   Call Now →
@@ -81,7 +81,7 @@ export default function ContactPage() {
 
             {/* EMAIL */}
             <a
-              href="mailto:punjabidairydelight@gmail.com"
+              href="mailto:customercare.pdd@outlook.com"
               className="flex items-start gap-5 rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg"
             >
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
@@ -91,7 +91,7 @@ export default function ContactPage() {
               <div className="min-w-0">
                 <h3 className="font-bold">Email Us</h3>
                 <p className="mt-1 break-all text-gray-600">
-                  punjabidairydelight@gmail.com
+                  customercare.pdd@outlook.com
                 </p>
                 <p className="mt-2 text-sm font-semibold text-[#0876C9]">
                   Send Email →
@@ -101,7 +101,7 @@ export default function ContactPage() {
 
             {/* ADDRESS */}
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Taragarh-Parmanand+Road%2C+Pathankot%2C+Punjab+143534"
+              href="https://www.google.com/maps/search/?api=1&query=-Parmanand+%2C+Pathankot%2C+Punjab+143534"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-5 rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg"
@@ -113,7 +113,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="font-bold">Our Location</h3>
                 <p className="mt-1 leading-7 text-gray-600">
-                  Taragarh-Parmanand Rd,
+                  Parmanand ,
                   Pathankot, Punjab – 143534
                 </p>
                 <p className="mt-2 text-sm font-semibold text-[#0876C9]">
@@ -175,7 +175,7 @@ export default function ContactPage() {
         </p>
 
         <a
-          href="https://wa.me/916283975797"
+          href="https://wa.me/916283575797"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 inline-block rounded-full bg-white px-9 py-4 font-bold text-[#07549A] transition hover:bg-blue-100"
