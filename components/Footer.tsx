@@ -183,7 +183,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center sm:flex-row sm:text-left">
 
           <p className="text-sm text-blue-100">
-           © 2026 Punjabi Dairy Delight. All Rights Reserved.
+           © 2025 Punjabi Dairy Delight. All Rights Reserved.
           </p>
 
           <p className="text-sm text-blue-100">

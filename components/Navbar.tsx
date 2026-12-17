@@ -48,7 +48,7 @@ export default function Navbar() {
 
         {/* ENQUIRE BUTTON */}
         <a
-          href="https://wa.me/916283975797"
+          href="https://wa.me/916283575797"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden whitespace-nowrap rounded-full bg-gradient-to-r from-[#07549A] to-[#168BCB] px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:scale-105 md:block lg:px-7"
