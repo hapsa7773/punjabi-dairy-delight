@@ -134,11 +134,11 @@ export default function Footer() {
           <div className="mt-6 space-y-5 text-sm text-blue-100">
 
             <a
-              href="tel:+916283975797"
+              href="tel:+916283575797"
               className="flex items-start gap-3 transition hover:text-white"
             >
               <span className="text-lg">☎</span>
-              <span>+91 6283975797</span>
+              <span>+91 6283575797</span>
             </a>
 
             <a
@@ -146,7 +146,7 @@ export default function Footer() {
               className="flex items-start gap-3 break-all transition hover:text-white"
             >
               <span className="text-lg">✉</span>
-              <span>punjabidairydelight@gmail.com</span>
+              <span>customercare.pdd@outlook.com</span>
             </a>
 
             <a
@@ -157,7 +157,7 @@ export default function Footer() {
             >
               <span className="text-lg">📍</span>
               <span>
-                Taragarh-Parmanand Road,
+                Parmanand,
                 Pathankot, Punjab – 143534
               </span>
             </a>
