@@ -102,29 +102,58 @@ export default function ContactPage() {
               </div>
             </a>
 
-            {/* ORIGINAL GOOGLE MAPS LOCATION */}
-            <div className="rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg">
-              <div className="flex items-start gap-5">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
-                  📍
+            {/* GOOGLE MAPS LOCATION */}
+            <div className="overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-md transition hover:shadow-xl">
+
+              <div className="relative h-[220px] w-full bg-[#EAF3FF]">
+                <iframe
+                  src="https://maps.google.com/maps?q=Parmanand%2C%20Pathankot%2C%20Punjab&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  title="Punjabi Dairy Delight Google Map"
+                  className="pointer-events-none"
+                />
+
+                <a
+                  href={googleMapsLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute right-3 top-3 rounded-lg bg-white px-4 py-2 text-xs font-bold text-[#07549A] shadow-md transition hover:bg-blue-50"
+                >
+                  View Larger Map ↗
+                </a>
+              </div>
+
+              <div className="flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+
+                <div className="flex items-start gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#EAF3FF] text-2xl">
+                    📍
+                  </div>
+
+                  <div>
+                    <h3 className="font-bold text-[#183B60]">
+                      Punjabi Dairy Delight
+                    </h3>
+
+                    <p className="mt-1 text-sm leading-6 text-gray-600">
+                      Parmanand, Pathankot,
+                      Punjab – 143534
+                    </p>
+                  </div>
                 </div>
 
-                <div>
-                  <h3 className="font-bold">Our Location</h3>
-                  <p className="mt-1 leading-7 text-gray-600">
-                    Parmanand,
-                    Pathankot, Punjab – 143534
-                  </p>
+                <a
+                  href={googleMapsLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#07549A] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#168BCB]"
+                >
+                  Get Directions →
+                </a>
 
-                  <a
-                    href={googleMapsLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-3 inline-flex items-center rounded-full bg-[#07549A] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#168BCB]"
-                  >
-                    Get Directions →
-                  </a>
-                </div>
               </div>
             </div>
 
@@ -135,8 +164,57 @@ export default function ContactPage() {
               rel="noopener noreferrer"
               className="flex items-start gap-5 rounded-2xl bg-[#F1F7FF] p-6 transition hover:shadow-lg"
             >
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-2xl">
-                ◎
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="30"
+                  height="30"
+                >
+                  <defs>
+                    <linearGradient
+                      id="instagramLogo"
+                      x1="0%"
+                      y1="100%"
+                      x2="100%"
+                      y2="0%"
+                    >
+                      <stop offset="0%" stopColor="#FEDA75" />
+                      <stop offset="35%" stopColor="#FA7E1E" />
+                      <stop offset="65%" stopColor="#D62976" />
+                      <stop offset="100%" stopColor="#962FBF" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    fill="none"
+                    stroke="url(#instagramLogo)"
+                    strokeWidth="2"
+                  />
+
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    fill="none"
+                    stroke="url(#instagramLogo)"
+                    strokeWidth="2"
+                  />
+
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1.2"
+                    fill="#D62976"
+                  />
+                </svg>
+
               </div>
 
               <div>
