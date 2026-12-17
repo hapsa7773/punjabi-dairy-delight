@@ -149,18 +149,18 @@ export default function Footer() {
               <span>customercare.pdd@outlook.com</span>
             </a>
 
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Taragarh-Parmanand+Road%2C+Pathankot%2C+Punjab+143534"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-start gap-3 leading-7 transition hover:text-white"
-            >
-              <span className="text-lg">📍</span>
-              <span>
-                Parmanand,
-                Pathankot, Punjab – 143534
-              </span>
-            </a>
+          <a
+  href="https://maps.app.goo.gl/xF46VXGcsYLLnX3s8?g_st=iw"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-start gap-3 leading-7 transition hover:text-white"
+>
+  <span className="text-lg">📍</span>
+  <span>
+    Parmanand,
+    Pathankot, Punjab – 143534
+  </span>
+</a>
             <div className="flex items-start gap-3">
   <span className="text-lg">✦</span>
   <div>
