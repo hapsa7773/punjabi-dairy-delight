@@ -87,7 +87,7 @@ export default function Navbar() {
           </div>
 
           <a
-            href="https://wa.me/916283975797"
+            href="https://wa.me/916283575797"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 block rounded-full bg-[#07549A] px-5 py-3 text-center font-bold text-white"
